@@ -78,6 +78,7 @@
 **targets imx6.cpu.1**
 
 > initial data
+
 **mdw 0x80494c50**
 
 `0x80494c50: e1d430b0`
