@@ -38,7 +38,7 @@
 
 `L2 unified cache Base Address 0xa02000, 16 ways`
 
-> lets play. Disable auto cache handling
+> lets play. Disable auto cache handling and make sure we use APB
 
 **targets imx6.cpu.0**
 
