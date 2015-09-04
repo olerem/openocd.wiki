@@ -20,12 +20,12 @@
 
 **cache l1 info**
 
-`D-Cache: linelen 32, associativity 4, nsets 255, cachesize 32 KBytes`
-`I-Cache: linelen 32, associativity 4, nsets 255, cachesize 32 KBytes`
+    D-Cache: linelen 32, associativity 4, nsets 255, cachesize 32 KBytes
+    I-Cache: linelen 32, associativity 4, nsets 255, cachesize 32 KBytes
 
 **cache l2x info**
 
-`L2 unified cache Base Address 0xa02000, 16 ways`
+    L2 unified cache Base Address 0xa02000, 16 ways
 
 > lets play. Disable auto cache handling and make sure we use APB
 
@@ -47,19 +47,19 @@
 
 **mdw 0x80494c50**
 
-`0x80494c50: e1d430b0 `
+    0x80494c50: e1d430b0 
 
 **mww 0x80494c50 0x0**
 
 **mdw 0x80494c50**
 
-`0x80494c50: 00000000`
+    0x80494c50: 00000000
 
 **cache l1 d inval 0x80494c50**
 
 **mdw 0x80494c50**
 
-`0x80494c50: e1d430b0`
+    0x80494c50: e1d430b0
 
 
 > Lets try to play with two cores
@@ -70,7 +70,7 @@
 
 **mdw 0x80494c50**
 
-`0x80494c50: e1d430b0`
+    0x80494c50: e1d430b0
 
 **mww 0x80494c50 0x0**
 
@@ -78,19 +78,19 @@
 
 **mdw 0x80494c50**
 
-`0x80494c50: 00000000  `
+    0x80494c50: 00000000
 
 **cache l1 d inval 0x80494c50**
 
 **mdw 0x80494c50** 
         
-`0x80494c50: 00000000 `
+    0x80494c50: 00000000
 
 **targets imx6.cpu.1**
 
 **mdw 0x80494c50**
 
-`0x80494c50: 00000000 `
+    0x80494c50: 00000000
 
 > drop l1 data cache
 
@@ -100,20 +100,18 @@
 
 > hmm... too late, already in l2x cache
 
-`0x80494c50: 00000000`
+    0x80494c50: 00000000
 
 > drop l2x cache
 
 **cache l2x inval 0x80494c50**
 
-`80494c50 : 10494c50   outer shareable  secured`
-
-`outer: Write-Back, Write-Allocate`
-
-`inner: Write-Back, Write-Allocate`
+    80494c50 : 10494c50   outer shareable  secured
+    outer: Write-Back, Write-Allocate
+    inner: Write-Back, Write-Allocate
 
 **mdw 0x80494c50**
 
 > ha... the data is back.       
 
-`0x80494c50: e1d430b0`
+    0x80494c50: e1d430b0
