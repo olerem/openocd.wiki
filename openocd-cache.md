@@ -1,29 +1,18 @@
 
 **halt**
 
-`target state: halted`
-
-`target halted in ARM state due to debug-request, current mode: Supervisor`
-
-`cpsr: 0x20000193 pc: 0x80494c50`
-
-`MMU: enabled, D-Cache: enabled, I-Cache: enabled`
-
-`ttbcr 0ttbr0 328f004attbr1 1000404a`
-
-`imx6.cpu.0 rev a, partnum c09, arch f, variant 2, implementor 41`
-
-`number of cache level 1`
-
-`imx6.cpu.0 cluster 0 core 0 multi core`
-
-`target state: halted`
-
-`target halted in ARM state due to debug-request, current mode: Supervisor`
-
-`cpsr: 0x200f0113 pc: 0x80081a10`
-
-`MMU: enabled, D-Cache: enabled, I-Cache: enabled`
+    target state: halted
+    target halted in ARM state due to debug-request, current mode: Supervisor
+    cpsr: 0x20000193 pc: 0x80494c50
+    MMU: enabled, D-Cache: enabled, I-Cache: enabled
+    ttbcr 0ttbr0 328f004attbr1 1000404a
+    imx6.cpu.0 rev a, partnum c09, arch f, variant 2, implementor 41
+    number of cache level 1`
+    imx6.cpu.0 cluster 0 core 0 multi core
+    target state: halted
+    target halted in ARM state due to debug-request, current mode: Supervisor
+    cpsr: 0x200f0113 pc: 0x80081a10
+    MMU: enabled, D-Cache: enabled, I-Cache: enabled
 
 > make sure l2x cache is configured. This configuration is SoC specific. TODO: for some reasons l2x is not configured from the script.
 
