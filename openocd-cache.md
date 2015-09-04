@@ -113,6 +113,7 @@
 `0x80494c50: 00000000`
 
 > drop l2x cache
+
 **cache l2x inval 0x80494c50**
 
 `80494c50 : 10494c50   outer shareable  secured`
