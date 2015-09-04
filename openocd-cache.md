@@ -104,6 +104,7 @@
 `0x80494c50: 00000000 `
 
 > drop l1 data cache
+
 **cache l1 d inval 0x80494c50**
 
 **mdw 0x80494c50**
